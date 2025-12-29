@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-jose
+passlib
+ortools
+
+# Resume parsing
+pypdf
+pillow
+pdf2image
+pytesseract
+
+# Gemini (optional AI – safe fallback exists)
+google-generativeai
